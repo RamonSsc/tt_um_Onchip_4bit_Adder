@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "4-bit Ripple Carry Adder"      # Project title
+  title:        "Onchip-UIS 4-bit Ripple Carry Adder"      # Project title
   author:       "Nestor Matajira"               # Your name
   discord:      "zhord0326"                              # Your discord username (optional)
   description:  "A structural 4-bit Ripple Carry Adder using half and full adders." # One line description
